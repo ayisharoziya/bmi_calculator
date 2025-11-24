@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class Bmi extends StatefulWidget {
   const Bmi({super.key});
@@ -30,7 +31,7 @@ class _BmiState extends State<Bmi> {
             gradient: LinearGradient(
               colors: [
                 const Color.fromARGB(255, 255, 255, 255),
-                Colors.blueAccent,
+                const Color.fromARGB(255, 93, 68, 255),
                 const Color.fromARGB(255, 39, 41, 176),
               ],
               begin: Alignment.bottomRight,
@@ -42,7 +43,7 @@ class _BmiState extends State<Bmi> {
             children: [
               Text(
                 "BMI CALCULATOR",
-                style: TextStyle(color: Colors.white, fontSize: 40),
+                style:GoogleFonts.oswald(color: Colors.white, fontSize: 40),
               ),
               SizedBox(
                 height: 300,
@@ -80,7 +81,7 @@ class _BmiState extends State<Bmi> {
                             ),
                           ),
                         ),
-                        SizedBox(height: 50),
+                        SizedBox(height: 20),
 
                         GestureDetector(onTap: () {
                           calculatebmi();
