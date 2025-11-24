@@ -14,7 +14,9 @@ class _BmiState extends State<Bmi> {
   void calculatebmi() {
     double height = double.parse(heightcontroller.text)/100; 
     double weight = double.parse(weightcontroller.text);
-    double bmi=weight/(height*height);} 
+    double bmi=weight/(height*height);setState(() {result="your bmi is ${bmi.toStringAsFixed(2)}";
+      
+    });} 
   
 
   @override
@@ -109,6 +111,7 @@ class _BmiState extends State<Bmi> {
                             ),
                           ),
                         ),
+                        Text(result)
                       ],
                     ),
                   ),
